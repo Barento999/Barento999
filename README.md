@@ -1,6 +1,6 @@
 # Hi, I'm Barento Hashum 👋
 
-### Full-Stack Developer | Software Engineering Student at Haramaya University
+### Full-Stack Developer | Software Engineering Student
 
 Building modern, scalable web applications with clean architecture and innovative solutions.
 
@@ -13,7 +13,7 @@ Building modern, scalable web applications with clean architecture and innovativ
 
 ## About Me
 
-I'm a Software Engineering student at **Haramaya University** with a deep interest in building modern, scalable web applications. I enjoy the full development lifecycle — from designing intuitive user interfaces to architecting robust backend systems and deploying them to the cloud.
+I'm a Software Engineering student with a deep interest in building modern, scalable web applications. I enjoy the full development lifecycle — from designing intuitive user interfaces to architecting robust backend systems and deploying them to the cloud.
 
 ### What I Do
 
@@ -79,65 +79,6 @@ I'm a Software Engineering student at **Haramaya University** with a deep intere
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Project Management System
-
-A collaborative platform for teams to manage projects, tasks, and workflows with real-time updates and analytics.
-
-**Stack:** React, Node.js, Express.js, MongoDB, Socket.io
-
-- Real-time collaboration with team invitations
-- Task management with status tracking and assignments
-- Calendar integration and deadline management
-- Analytics dashboard with activity insights
-
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Barento999/project-management)
-
-</td>
-<td width="50%" valign="top">
-
-### Habesha Market
-
-An e-commerce platform connecting customers with local businesses through product discovery, secure transactions, and order management.
-
-**Stack:** React, Node.js, Express.js, MongoDB, Stripe
-
-- Product listings with search and filtering
-- Secure payment processing via Stripe
-- Order tracking and history
-- Product reviews and ratings system
-
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Barento999/habesha-market)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Student Management System
-
-A web application for managing student records, academic performance, attendance, and report generation.
-
-**Stack:** PHP, MySQL, JavaScript, Bootstrap
-
-- Student registration and profile management
-- Grade management with transcript generation
-- Attendance tracking and reporting
-- PDF report generation
-- Multi-role authentication system
-
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Barento999/student-management)
-
-</td>
-</tr>
-</table>
 
 ---
 
